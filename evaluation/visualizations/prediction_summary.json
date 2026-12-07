@@ -1,0 +1,63 @@
+{
+  "split": "test",
+  "custom_model_dir": "models/custom_ppocrv5_mobile_det",
+  "composite_figure": "evaluation/figures/pretrained_vs_finetuned_predictions.png",
+  "samples": [
+    {
+      "filename": "0002.jpg",
+      "description": "Curved tub / perspective text",
+      "image_size": [
+        400,
+        314
+      ],
+      "ground_truth_polygons": 26,
+      "pretrained_detected_polygons": 14,
+      "finetuned_detected_polygons": 28,
+      "pretrained_cpu_ms": 4523.76,
+      "finetuned_cpu_ms": 8201.4,
+      "visualization_file": "evaluation/visualizations/test_0002_comparison.png"
+    },
+    {
+      "filename": "0021.jpg",
+      "description": "Jar & neck label declarations",
+      "image_size": [
+        394,
+        400
+      ],
+      "ground_truth_polygons": 46,
+      "pretrained_detected_polygons": 21,
+      "finetuned_detected_polygons": 29,
+      "pretrained_cpu_ms": 5923.53,
+      "finetuned_cpu_ms": 7954.65,
+      "visualization_file": "evaluation/visualizations/test_0021_comparison.png"
+    },
+    {
+      "filename": "0026.jpg",
+      "description": "Dense nutrition & ingredients panel",
+      "image_size": [
+        400,
+        315
+      ],
+      "ground_truth_polygons": 135,
+      "pretrained_detected_polygons": 9,
+      "finetuned_detected_polygons": 36,
+      "pretrained_cpu_ms": 2940.57,
+      "finetuned_cpu_ms": 10699.12,
+      "visualization_file": "evaluation/visualizations/test_0026_comparison.png"
+    },
+    {
+      "filename": "0070.jpg",
+      "description": "Glossy bottle label",
+      "image_size": [
+        225,
+        400
+      ],
+      "ground_truth_polygons": 18,
+      "pretrained_detected_polygons": 6,
+      "finetuned_detected_polygons": 23,
+      "pretrained_cpu_ms": 2647.47,
+      "finetuned_cpu_ms": 4212.27,
+      "visualization_file": "evaluation/visualizations/test_0070_comparison.png"
+    }
+  ]
+}

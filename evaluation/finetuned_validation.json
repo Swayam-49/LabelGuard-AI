@@ -1,0 +1,8 @@
+{
+    "split": "validation",
+    "model": "/content/drive/MyDrive/LabelGuard-AI/output/finetune_3epochs/best_accuracy",
+    "precision": 0.6665642286416718,
+    "recall": 0.6102553281282971,
+    "hmean": 0.6371681415929202,
+    "fps": 9.293688171641312
+}

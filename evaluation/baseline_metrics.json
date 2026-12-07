@@ -1,0 +1,11 @@
+{
+    "model": "PP-OCRv5_mobile_det",
+    "checkpoint": "PP-OCRv5_mobile_det_pretrained.pdparams",
+    "split": "validation",
+    "images": 1092,
+    "precision": 0.4845087493371714,
+    "recall": 0.22494197087993248,
+    "hmean": 0.3072415035426925,
+    "fps": 9.056963145014684,
+    "fine_tuned": false
+}

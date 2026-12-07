@@ -1,0 +1,716 @@
+{
+  "comparison_note": "Side-by-side comparison on 4 identical packaging images using official PP-OCRv5_mobile_rec recognition model on CPU. Detection count and recognition confidence are descriptive execution telemetry, not measured accuracy.",
+  "images_evaluated": [
+    "0002.jpg",
+    "0021.jpg",
+    "0026.jpg",
+    "4123.jpg"
+  ],
+  "modes": {
+    "pretrained": {
+      "model_info": {
+        "detector_mode": "pretrained",
+        "detector_model_name": "PP-OCRv5_mobile_det",
+        "detector_model_path": null,
+        "recognizer_model_name": "PP-OCRv5_mobile_rec",
+        "device": "cpu",
+        "ocr_python_version": "3.12.4"
+      },
+      "total_regions_detected": 49,
+      "mean_ocr_confidence": 0.8016,
+      "end_to_end_api_time_ms": 23684.07,
+      "compliance_summary": {
+        "detected_count": 0,
+        "potential_issue_count": 0,
+        "not_detected_count": 8,
+        "manual_verification_count": 4,
+        "not_applicable_count": 0,
+        "overall_guidance": "0 declaration(s) detected cleanly; 4 require manual verification and 8 were not detected in uploaded panels.",
+        "disclaimer": "LabelGuard AI provides automated OCR-based screening assistance only. It does not constitute official legal certification or definitive FSSAI or Legal Metrology compliance verification. OCR recognition confidence reflects character-read certainty on detected regions, not measured detection accuracy or probability of legal compliance. Absence of a declaration in OCR output does not confirm its absence from the physical package."
+      },
+      "per_image": [
+        {
+          "filename": "0002.jpg",
+          "width": 400,
+          "height": 314,
+          "region_count": 11,
+          "mean_ocr_confidence": 0.7027,
+          "processing_time_ms": 4373.76,
+          "sample_texts": [
+            {
+              "text": "Smale eurd",
+              "confidence": 0.8877
+            },
+            {
+              "text": "LOWFAT",
+              "confidence": 0.9903
+            },
+            {
+              "text": "COTTAGE",
+              "confidence": 0.9969
+            },
+            {
+              "text": "CHEESEOD",
+              "confidence": 0.919
+            },
+            {
+              "text": "\u5438\u8fce",
+              "confidence": 0.0884
+            },
+            {
+              "text": "1.5%MILKFAT MINIMUI",
+              "confidence": 0.9669
+            },
+            {
+              "text": "Tar etS",
+              "confidence": 0.5049
+            },
+            {
+              "text": "PERISHABLE KEEPREFRIGERATED",
+              "confidence": 0.936
+            },
+            {
+              "text": "SprLl",
+              "confidence": 0.2593
+            },
+            {
+              "text": "NETWT.160Z\uff081LB)454g",
+              "confidence": 0.938
+            },
+            {
+              "text": "0",
+              "confidence": 0.242
+            }
+          ],
+          "all_recognized_texts": [
+            "Smale eurd",
+            "LOWFAT",
+            "COTTAGE",
+            "CHEESEOD",
+            "\u5438\u8fce",
+            "1.5%MILKFAT MINIMUI",
+            "Tar etS",
+            "PERISHABLE KEEPREFRIGERATED",
+            "SprLl",
+            "NETWT.160Z\uff081LB)454g",
+            "0"
+          ]
+        },
+        {
+          "filename": "0021.jpg",
+          "width": 394,
+          "height": 400,
+          "region_count": 20,
+          "mean_ocr_confidence": 0.8299,
+          "processing_time_ms": 6313.53,
+          "sample_texts": [
+            {
+              "text": "lemon&",
+              "confidence": 0.9652
+            },
+            {
+              "text": "coriander",
+              "confidence": 0.997
+            },
+            {
+              "text": "Manzanilla olives",
+              "confidence": 0.985
+            },
+            {
+              "text": "32ofapot (aso",
+              "confidence": 0.7749
+            },
+            {
+              "text": "INTTGY",
+              "confidence": 0.4987
+            },
+            {
+              "text": "184g",
+              "confidence": 0.9695
+            },
+            {
+              "text": "SMT",
+              "confidence": 0.9147
+            },
+            {
+              "text": "10.6g",
+              "confidence": 0.8119
+            },
+            {
+              "text": "0.70",
+              "confidence": 0.9525
+            },
+            {
+              "text": "5%",
+              "confidence": 0.5582
+            },
+            {
+              "text": "15%",
+              "confidence": 0.7907
+            },
+            {
+              "text": "10",
+              "confidence": 0.851
+            }
+          ],
+          "all_recognized_texts": [
+            "lemon&",
+            "coriander",
+            "Manzanilla olives",
+            "32ofapot (aso",
+            "INTTGY",
+            "184g",
+            "SMT",
+            "10.6g",
+            "0.70",
+            "5%",
+            "15%",
+            "10",
+            "15",
+            "31%",
+            "%of the Referemce Intakes",
+            "R000k",
+            "Keep refrigerated",
+            "Use by",
+            "24 SEP",
+            "L06 o0.08"
+          ]
+        },
+        {
+          "filename": "0026.jpg",
+          "width": 400,
+          "height": 315,
+          "region_count": 9,
+          "mean_ocr_confidence": 0.7969,
+          "processing_time_ms": 3186.11,
+          "sample_texts": [
+            {
+              "text": "CARAMELSWIRL",
+              "confidence": 0.9946
+            },
+            {
+              "text": "Churned",
+              "confidence": 0.8718
+            },
+            {
+              "text": "uced Fat ce Creamwith aCaramel Swirl",
+              "confidence": 0.7872
+            },
+            {
+              "text": "ORLFLRORASDED",
+              "confidence": 0.5454
+            },
+            {
+              "text": "C40",
+              "confidence": 0.5767
+            },
+            {
+              "text": "ONO%O",
+              "confidence": 0.6034
+            },
+            {
+              "text": "ANNATTO EXTRACT(COLOR)",
+              "confidence": 0.9059
+            },
+            {
+              "text": "20652005911",
+              "confidence": 0.938
+            },
+            {
+              "text": "3FL.0Z.(88mL)",
+              "confidence": 0.949
+            }
+          ],
+          "all_recognized_texts": [
+            "CARAMELSWIRL",
+            "Churned",
+            "uced Fat ce Creamwith aCaramel Swirl",
+            "ORLFLRORASDED",
+            "C40",
+            "ONO%O",
+            "ANNATTO EXTRACT(COLOR)",
+            "20652005911",
+            "3FL.0Z.(88mL)"
+          ]
+        },
+        {
+          "filename": "4123.jpg",
+          "width": 171,
+          "height": 400,
+          "region_count": 9,
+          "mean_ocr_confidence": 0.8644,
+          "processing_time_ms": 2740.4,
+          "sample_texts": [
+            {
+              "text": "200ml",
+              "confidence": 0.9888
+            },
+            {
+              "text": "Net Ounntity",
+              "confidence": 0.8034
+            },
+            {
+              "text": "all taxes",
+              "confidence": 0.7994
+            },
+            {
+              "text": "\u2022",
+              "confidence": 0.2485
+            },
+            {
+              "text": "Good",
+              "confidence": 0.9954
+            },
+            {
+              "text": "Almond",
+              "confidence": 0.9683
+            },
+            {
+              "text": "Fresh",
+              "confidence": 0.9974
+            },
+            {
+              "text": "Natural",
+              "confidence": 0.9899
+            },
+            {
+              "text": "Unsweetened",
+              "confidence": 0.9881
+            }
+          ],
+          "all_recognized_texts": [
+            "200ml",
+            "Net Ounntity",
+            "all taxes",
+            "\u2022",
+            "Good",
+            "Almond",
+            "Fresh",
+            "Natural",
+            "Unsweetened"
+          ]
+        }
+      ],
+      "detected_or_uncertain_declarations": [
+        {
+          "field_key": "product_name",
+          "label": "Product Name",
+          "status": "uncertain",
+          "value": "Smale eurd LOWFAT",
+          "normalized_value": "Smale eurd LOWFAT",
+          "confidence": 0.8877
+        },
+        {
+          "field_key": "net_quantity",
+          "label": "Net Quantity",
+          "status": "uncertain",
+          "value": "NETWT.160Z(1LB)454g 0",
+          "normalized_value": "454 g",
+          "confidence": 0.242
+        },
+        {
+          "field_key": "expiry_date",
+          "label": "Expiry / Best Before",
+          "status": "uncertain",
+          "value": "Use by 24 SEP",
+          "normalized_value": "24 SEP",
+          "confidence": 0.9407
+        }
+      ]
+    },
+    "custom": {
+      "model_info": {
+        "detector_mode": "custom",
+        "detector_model_name": "PP-OCRv5_mobile_det",
+        "detector_model_path": "D:\\LabelGuard-AI\\models\\custom_ppocrv5_mobile_det",
+        "recognizer_model_name": "PP-OCRv5_mobile_rec",
+        "device": "cpu",
+        "ocr_python_version": "3.12.4"
+      },
+      "total_regions_detected": 104,
+      "mean_ocr_confidence": 0.7632,
+      "end_to_end_api_time_ms": 39927.97,
+      "compliance_summary": {
+        "detected_count": 1,
+        "potential_issue_count": 0,
+        "not_detected_count": 8,
+        "manual_verification_count": 3,
+        "not_applicable_count": 0,
+        "overall_guidance": "1 declaration(s) detected cleanly; 3 require manual verification and 8 were not detected in uploaded panels.",
+        "disclaimer": "LabelGuard AI provides automated OCR-based screening assistance only. It does not constitute official legal certification or definitive FSSAI or Legal Metrology compliance verification. OCR recognition confidence reflects character-read certainty on detected regions, not measured detection accuracy or probability of legal compliance. Absence of a declaration in OCR output does not confirm its absence from the physical package."
+      },
+      "per_image": [
+        {
+          "filename": "0002.jpg",
+          "width": 400,
+          "height": 314,
+          "region_count": 26,
+          "mean_ocr_confidence": 0.7861,
+          "processing_time_ms": 8833.42,
+          "sample_texts": [
+            {
+              "text": "TRADER",
+              "confidence": 0.9962
+            },
+            {
+              "text": "JOE'S",
+              "confidence": 0.9098
+            },
+            {
+              "text": "h",
+              "confidence": 0.3866
+            },
+            {
+              "text": "Smale",
+              "confidence": 0.8782
+            },
+            {
+              "text": "eurd",
+              "confidence": 0.8447
+            },
+            {
+              "text": "LOW",
+              "confidence": 0.8386
+            },
+            {
+              "text": "FAT",
+              "confidence": 0.9615
+            },
+            {
+              "text": "COTTAGE",
+              "confidence": 0.9942
+            },
+            {
+              "text": "507",
+              "confidence": 0.4103
+            },
+            {
+              "text": "CHEESE",
+              "confidence": 0.9953
+            },
+            {
+              "text": "\u2460D",
+              "confidence": 0.8143
+            },
+            {
+              "text": "X",
+              "confidence": 0.1235
+            }
+          ],
+          "all_recognized_texts": [
+            "TRADER",
+            "JOE'S",
+            "h",
+            "Smale",
+            "eurd",
+            "LOW",
+            "FAT",
+            "COTTAGE",
+            "507",
+            "CHEESE",
+            "\u2460D",
+            "X",
+            "1.5%",
+            "MIL",
+            "LKFAT",
+            "MINIMUN",
+            "Taor3e1Sml",
+            "PERISHABLE",
+            "MEEP",
+            "REFRIGERATEO",
+            "59010",
+            "NETWT.",
+            "160Z\uff081",
+            "LB",
+            "454g",
+            "089881"
+          ]
+        },
+        {
+          "filename": "0021.jpg",
+          "width": 394,
+          "height": 400,
+          "region_count": 28,
+          "mean_ocr_confidence": 0.7729,
+          "processing_time_ms": 7994.42,
+          "sample_texts": [
+            {
+              "text": "lemon",
+              "confidence": 0.95
+            },
+            {
+              "text": "8",
+              "confidence": 0.8462
+            },
+            {
+              "text": "coriander",
+              "confidence": 0.9963
+            },
+            {
+              "text": "Manzanilla",
+              "confidence": 0.9798
+            },
+            {
+              "text": "olives",
+              "confidence": 0.978
+            },
+            {
+              "text": "bu",
+              "confidence": 0.9513
+            },
+            {
+              "text": "Sainsbury's",
+              "confidence": 0.9662
+            },
+            {
+              "text": "M2ofapot(asce",
+              "confidence": 0.8658
+            },
+            {
+              "text": "14301",
+              "confidence": 0.4547
+            },
+            {
+              "text": "INTRG",
+              "confidence": 0.8232
+            },
+            {
+              "text": "1",
+              "confidence": 0.0726
+            },
+            {
+              "text": "+",
+              "confidence": 0.0529
+            }
+          ],
+          "all_recognized_texts": [
+            "lemon",
+            "8",
+            "coriander",
+            "Manzanilla",
+            "olives",
+            "bu",
+            "Sainsbury's",
+            "M2ofapot(asce",
+            "14301",
+            "INTRG",
+            "1",
+            "+",
+            "029",
+            "1.84",
+            "SMT",
+            "10.6g",
+            "5%",
+            "15%",
+            "1%",
+            "31%",
+            "%of the Reference Intakes",
+            "5",
+            "BM",
+            "0C2000k",
+            "Keep refrigerated",
+            "Use by",
+            "24",
+            "SEP"
+          ]
+        },
+        {
+          "filename": "0026.jpg",
+          "width": 400,
+          "height": 315,
+          "region_count": 34,
+          "mean_ocr_confidence": 0.722,
+          "processing_time_ms": 11061.78,
+          "sample_texts": [
+            {
+              "text": "ICE",
+              "confidence": 0.6725
+            },
+            {
+              "text": "CREAM",
+              "confidence": 0.9887
+            },
+            {
+              "text": "CARAMEL",
+              "confidence": 0.9898
+            },
+            {
+              "text": "Chwuned",
+              "confidence": 0.9115
+            },
+            {
+              "text": "SWIRL",
+              "confidence": 0.9585
+            },
+            {
+              "text": "SWEETENEO",
+              "confidence": 0.9181
+            },
+            {
+              "text": "WAT",
+              "confidence": 0.8961
+            },
+            {
+              "text": "BUTTERMI",
+              "confidence": 0.9608
+            },
+            {
+              "text": "Nea",
+              "confidence": 0.4199
+            },
+            {
+              "text": "Cream witn a Caramel Swirl",
+              "confidence": 0.8345
+            },
+            {
+              "text": "SY",
+              "confidence": 0.7902
+            },
+            {
+              "text": "S0",
+              "confidence": 0.4119
+            }
+          ],
+          "all_recognized_texts": [
+            "ICE",
+            "CREAM",
+            "CARAMEL",
+            "Chwuned",
+            "SWIRL",
+            "SWEETENEO",
+            "WAT",
+            "BUTTERMI",
+            "Nea",
+            "Cream witn a Caramel Swirl",
+            "SY",
+            "S0",
+            "NATURALEART",
+            "S",
+            "RD",
+            "CREAN",
+            "CARAME",
+            "UEVS",
+            "SINS",
+            "SUO",
+            "KOEYISNSOO",
+            "HVOG",
+            "FCORN",
+            "C00",
+            "ANNATTOEXTRACTCOLORN",
+            "AFRUCTOS",
+            "SYRUR",
+            "XANTHAN GUIR",
+            "CO8N",
+            "0",
+            "20652005911",
+            "3FL",
+            "OZ.",
+            "(88mL)"
+          ]
+        },
+        {
+          "filename": "4123.jpg",
+          "width": 171,
+          "height": 400,
+          "region_count": 16,
+          "mean_ocr_confidence": 0.7967,
+          "processing_time_ms": 4578.68,
+          "sample_texts": [
+            {
+              "text": "MRP inc. of",
+              "confidence": 0.7393
+            },
+            {
+              "text": "CODE",
+              "confidence": 0.9297
+            },
+            {
+              "text": "Me Onntity",
+              "confidence": 0.7652
+            },
+            {
+              "text": "all taxes",
+              "confidence": 0.9068
+            },
+            {
+              "text": "200ml",
+              "confidence": 0.9961
+            },
+            {
+              "text": "NH",
+              "confidence": 0.6533
+            },
+            {
+              "text": "\u25cf",
+              "confidence": 0.1912
+            },
+            {
+              "text": "S0",
+              "confidence": 0.666
+            },
+            {
+              "text": "Good",
+              "confidence": 0.9952
+            },
+            {
+              "text": "Almond",
+              "confidence": 0.9726
+            },
+            {
+              "text": "Fresh",
+              "confidence": 0.9947
+            },
+            {
+              "text": "Natural",
+              "confidence": 0.9803
+            }
+          ],
+          "all_recognized_texts": [
+            "MRP inc. of",
+            "CODE",
+            "Me Onntity",
+            "all taxes",
+            "200ml",
+            "NH",
+            "\u25cf",
+            "S0",
+            "Good",
+            "Almond",
+            "Fresh",
+            "Natural",
+            "Unsweetened",
+            "5",
+            "Ot",
+            "200"
+          ]
+        }
+      ],
+      "detected_or_uncertain_declarations": [
+        {
+          "field_key": "product_name",
+          "label": "Product Name",
+          "status": "extracted",
+          "value": "coriander Manzanilla olives",
+          "normalized_value": "coriander Manzanilla olives",
+          "confidence": 0.978
+        },
+        {
+          "field_key": "net_quantity",
+          "label": "Net Quantity",
+          "status": "uncertain",
+          "value": "NETWT. 160Z(1 LB 454g 089881",
+          "normalized_value": "454 g",
+          "confidence": 0.3125
+        },
+        {
+          "field_key": "expiry_date",
+          "label": "Expiry / Best Before",
+          "status": "uncertain",
+          "value": "Use by 24 SEP",
+          "normalized_value": "24 SEP",
+          "confidence": 0.9769
+        }
+      ]
+    }
+  }
+}

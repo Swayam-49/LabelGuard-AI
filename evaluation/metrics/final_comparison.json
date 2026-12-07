@@ -1,0 +1,78 @@
+{
+  "experiment": "PP-OCRv5_mobile_det_fine_tuning",
+  "architecture": {
+    "model_name": "PP-OCRv5_mobile_det",
+    "algorithm": "DB",
+    "backbone": "PPLCNetV3 (scale=0.75)",
+    "neck": "RSEFPN (out_channels=96, shortcut=true)",
+    "head": "DBHead (k=50, fix_nan=true)"
+  },
+  "training_summary": {
+    "epochs": 3,
+    "optimizer": "Adam (L2=5e-05)",
+    "lr_schedule": "Cosine (learning_rate=0.0001, warmup_epoch=1)",
+    "batch_size_per_card": 4,
+    "train_samples_deduplicated": 8727,
+    "validation_samples": 1092,
+    "test_samples": 1092,
+    "checkpoint_evaluated": "/content/drive/MyDrive/LabelGuard-AI/output/finetune_3epochs/best_accuracy",
+    "evaluation_hardware": "Google Colab NVIDIA T4 GPU (Compute Capability 7.5, Paddle 3.0.0-beta2 / CUDA 12.3 / cuDNN 9.0)"
+  },
+  "validation": {
+    "images": 1092,
+    "pretrained": {
+      "precision": 0.4845087493371714,
+      "recall": 0.22494197087993248,
+      "hmean": 0.3072415035426925,
+      "fps": 9.056963145014684,
+      "source_file": "evaluation/baseline_metrics.json"
+    },
+    "finetuned": {
+      "precision": 0.6665642286416718,
+      "recall": 0.6102553281282971,
+      "hmean": 0.6371681415929202,
+      "fps": 9.293688171641312,
+      "source_file": "evaluation/finetuned_validation.json",
+      "config_file": "evaluation/finetuned_validation_config.yml"
+    },
+    "delta": {
+      "precision": 0.1820554793045004,
+      "recall": 0.3853133572483646,
+      "hmean": 0.3299266380502277,
+      "fps": 0.236725026626628
+    }
+  },
+  "test": {
+    "images": 1092,
+    "pretrained": {
+      "precision": 0.4888020441905907,
+      "recall": 0.23847761522384775,
+      "hmean": 0.32055989551245717,
+      "fps": 8.793309201242877,
+      "source_file": "evaluation/pretrained_test.json",
+      "source_log": "evaluation/pretrained_test(1).log",
+      "config_file": "evaluation/pretrained_test_config.yml"
+    },
+    "finetuned": {
+      "precision": 0.6367790057406179,
+      "recall": 0.5978806878597881,
+      "hmean": 0.6167170953101362,
+      "fps": 8.630916165864871,
+      "source_file": "evaluation/finetuned_test.json",
+      "config_file": "evaluation/finetuned_test_config.yml"
+    },
+    "delta": {
+      "precision": 0.1479769615500272,
+      "recall": 0.35940307263594035,
+      "hmean": 0.29615719979767903,
+      "fps": -0.16239303537800585
+    }
+  },
+  "figures": {
+    "validation_vs_test_png": "evaluation/figures/validation_vs_test_comparison.png",
+    "validation_vs_test_svg": "evaluation/figures/validation_vs_test_comparison.svg",
+    "gains_and_throughput_png": "evaluation/figures/metric_gains_and_throughput.png",
+    "gains_and_throughput_svg": "evaluation/figures/metric_gains_and_throughput.svg",
+    "qualitative_predictions_png": "evaluation/figures/pretrained_vs_finetuned_predictions.png"
+  }
+}

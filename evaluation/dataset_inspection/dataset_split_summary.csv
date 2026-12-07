@@ -1,0 +1,4 @@
+Split,Images,Total Boxes,Mean Boxes/Image,Min Boxes,Max Boxes
+train,8736,224980,25.75,1,617
+valid,1092,28475,26.08,1,626
+test,1092,27302,25.0,1,283

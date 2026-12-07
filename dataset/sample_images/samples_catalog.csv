@@ -1,0 +1,31 @@
+sample_filename,original_split,original_filename,width_px,height_px,exif_orientation,polygon_count,ignored_region_count,sample_transcriptions,sha256
+images/train_0004.jpg,train,0004.jpg,236,400,1,31,0,四 | ALMA | SEAFOO | FILETTI | DI | TONNO,59ed1d930a4a75cbf44f819dd70ad46a6af398ef85785b10ccf0393ac248240c
+images/train_0012.jpg,train,0012.jpg,330,400,1,69,0,TEXT | MYKETO | TO | 44123 | NEW | LOOK,c3367601872fbebaec0a33e5e4df83f461b1bf7ecc91debd1a1a670ed63666da
+images/train_0017.jpg,train,0017.jpg,400,231,1,8,0,Lindi | SIGNATURE | COLLECTION | Assorted | Crates | NET,f466d161ce7622b1623917bea43ab22108f76c6a1d7d2ed71023d504432038c7
+images/train_0030.jpg,train,0030.jpg,158,400,1,13,0,NO | HIGH | FRUCTOSE | 370 | simple | truth,f1c0cf788ccf2c8c63495274f08a3c9b8a6e30ac5999609c1540fe804138de83
+images/train_0036.jpg,train,0036.jpg,368,400,1,61,0,SERVES | 1 | FREE | FROM | simple | truth,343942f6bd80ed2becf25781357080f99b6648e6a8940a3cde28b884541ebb6a
+images/train_0058.jpg,train,0058.jpg,400,399,1,118,0,Kroger | KEEP | REFRIGERATED | AT | OR | BELOW,7868b87ab967e14a54e23e3cbd5dd4b32a989bcaf273ac9bca470ed69bdab99a
+images/train_4123.jpg,train,4123.jpg,171,400,1,35,0,MRP | Inc. | of | CODE | : | all,670ed66ec67ee1eee64e35b85afc4fc1400ce779c686c8ba271518ce8746c008
+images/train_7141.jpg,train,7141.jpg,2666,2000,1,56,0,WORLD | RENOWNED | SRI | LANKA'S | NUMBER | CRACKER,27c5e176230fd62460754f40ab8dc9b66b7ef6bfbe74ed630599351a396a9f69
+images/train_7203.jpg,train,7203.jpg,1742,3264,1,105,0,"67,9F | - | BRITANNIA | 009 | , | UTTAR",6e5197a83b400f6291d1e68e4532a626a8a501d5be9767643c8890bff44f4c8f
+images/train_7227.jpg,train,7227.jpg,3576,2525,1,222,0,Amul | malai | Paneer | PANEER | FRESH | POWER,a8ed0c8dfb832e1a2c65aed851e145dacd25b744bf260d2abe50db7e4e476932
+images/valid_0001.jpg,valid,0001.jpg,323,400,1,42,0,NO | PLASTIC | CUP | . | ALWAYS | SMOOTH,8eaaab626d6384547da5c332ffbfbd2b4cec129c8c8431e5defe77448f6d7a50
+images/valid_0005.jpg,valid,0005.jpg,356,400,1,20,0,деэр | HOMESTYLE | PARATHA | A | MULTI | -,0c406306883244bf9b0b19b0d566d5f49da54a23dc516c5dfd81af416cfb9601
+images/valid_0010.jpg,valid,0010.jpg,300,400,1,3,0,PISTACHIO | PLANT | PROTEIN,1232f4bb7c81deeeea55a05d5dcbccccd08848e061f4215d2602c5c8a46c0ca8
+images/valid_0015.jpg,valid,0015.jpg,234,400,1,9,0,Icing | sugar | by | Sainsbury's | for | butter,f370c3eb29139c7c90d0bd35b4c4ecb31d12a685d41b5b50dc4a91a2adf26a15
+images/valid_0020.jpg,valid,0020.jpg,343,400,1,25,0,960 | kfast | Du | great | taste | Mary,1d8aaa43d38773adfc1f443ca248bfea183bdeb46132d24b9adc7fc6b0802452
+images/valid_0025.jpg,valid,0025.jpg,400,334,1,46,0,SERVING | SUGGESTION | SMADE | ALWAYS | WITH | MILK,f7d0c47ab1a622024af13883469055bf72b8a1f53e0b3a429f134628912a595f
+images/valid_0030.jpg,valid,0030.jpg,154,400,1,37,0,PERBE | KEEP | ⓇD | 32 | FL | OZ,7f31348d7404ead3f93409dfd1fdc1110afe096ebc6b62a8ce0a217cc15636f1
+images/valid_0040.jpg,valid,0040.jpg,400,300,1,57,0,TRADER | JOE'S | Nutrition | Facts | Calories | 140,02266dcf594779fbb9ba65e54846e73dc4ab6938ef91430fb9a101c9ee7b5465
+images/valid_0050.jpg,valid,0050.jpg,400,200,1,38,0,BUTTERBALL | Turkey | Burgers | WITH | NATURAL | FLAVORINGS,2010dbd9c631f2c37a06a3fa95237abc309f6c192507d05c2038f3e41514cb3b
+images/valid_0060.jpg,valid,0060.jpg,376,400,1,15,0,D | E06301012 | CHEEZ | - | T | baked,70fdd69326d44c49ca5b6dc142ff3cb91cf0470f3cf724c86d4586341f2f5dbf
+images/test_0002.jpg,test,0002.jpg,400,314,1,26,0,CHEESE | 1.5 | % | MILKFAT | MINIMUM | PERISHABLE,f506cd4054d623e9106c6f1f24e6a47cf96bb93f05ff96bc03ec49ebec1f9f33
+images/test_0010.jpg,test,0010.jpg,202,400,1,21,0,Information | Nutrition | OZ | Back | TASTE | FAT,00bef224305f9918427ad133c0fe8a17053ae5253b20d503d961df100b9bf735
+images/test_0018.jpg,test,0018.jpg,400,311,1,43,0,WHITE | TURKEY | KEEP | REFRIGERATED | NET | WT,8238e3bb4d45835b47a0d9f33ac7400a3b55fd161674c54849eed1807b61219b
+images/test_0021.jpg,test,0021.jpg,394,400,1,46,0,lemon | & | coriander | Manzanilla | olives | by,67197d47f43d09a171ee417739fad61598de63d3b3f835eaae5e5a0d364c7a5d
+images/test_0026.jpg,test,0026.jpg,400,315,1,135,0,"Flavor | , | CEDAR | CREST | ICE | CREAM",1f041753e41885473156fbd39ed1dd307096016f14a93e0f5dd5630864742945
+images/test_0054.jpg,test,0054.jpg,300,400,1,116,0,1905 | 100 | % | NATURAL | SPRING | WATER,a8f82b8eff1e0653fc1b6b34f6a582bf94dadc3817fcd41cdb0b068d5fcc0ba1
+images/test_0070.jpg,test,0070.jpg,225,400,6,18,0,TORACRA | HOT | CHILI | SAUCE | PIMENT | ROUGE,838e8394919b4c6e71c6fbbc79e0519c5c91cb7882bc9db23da00cff1305bbb5
+images/test_0083.jpg,test,0083.jpg,255,400,1,38,0,INFORMATION | Only | REAL | INGREDIENTS | Orville | Redenbacher's,f095ad05302f080d498f5fbc386342c757f8fc6a4ca1e0cefcaa00d9ada68090
+images/test_0121.jpg,test,0121.jpg,347,400,1,10,0,Reese's | POPPED | SNACK | MIX | NET | INT,5c34e05e9d89304d80da404c7e0e09aa297982b84c25d440ee0624c6ca1f6caa
+images/test_0251.jpg,test,0251.jpg,219,400,1,14,0,CAPPUCCINO | VANILLA | FRENCH | Hortons | Tim | ET,0c955472fc48808a439867c999187d3f89a5d7fc57cb1e7cbd22501144acbdf6

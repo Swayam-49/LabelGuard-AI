@@ -1,0 +1,22 @@
+{
+  "experiment": "PP-OCRv5_mobile_det_fine_tuning",
+  "architecture": "PPLCNetV3_RSEFPN_DBHead",
+  "training_samples": 8727,
+  "validation_samples": 1092,
+  "test_samples": 1092,
+  "baseline_validation": {
+    "precision": 0.4845087493371714,
+    "recall": 0.22494197087993248,
+    "hmean": 0.3072415035426925
+  },
+  "finetuned_validation": {
+    "precision": null,
+    "recall": null,
+    "hmean": null
+  },
+  "final_test": {
+    "precision": null,
+    "recall": null,
+    "hmean": null
+  }
+}

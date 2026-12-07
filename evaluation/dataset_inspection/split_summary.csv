@@ -1,0 +1,4 @@
+split,images,boxes,avg_boxes,min_area,max_area,avg_area,oob_boxes,zero_area
+train,8736,224980,25.75,6.0,3365840.0,4526.39,0,0
+valid,1092,28475,26.08,6.0,1599087.0,4026.53,0,0
+test,1092,27302,25.0,3.0,4149080.0,6154.46,11,0
